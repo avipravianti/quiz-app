@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Quiz!</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <div class="container">
+            <!-- Welcome Screen -->
+            <div id="welcome-screen" class="card">
+                <h1 class="title">Quiz Time!</h1>
+                <p class="subtitle">Test your knowledge with these fun questions</p>
+                <button id="start-btn" class="btn">Start Quiz</button>
+            </div>
+
+            <!-- Quiz Screen -->
+            <div id="quiz-screen" class="card hidden">
+                <div class="quiz-header">
+                    <h2 id="question-text" class="question">Question text here</h2>
+                    <div class="quiz-info">
+                        <span id="question-counter">Question 1 of 5</span>
+                        <span id="score-display">Score: 0</span>
+                    </div>
+                </div>
+
+                <div id="answers-container" class="answers">
+                    <!-- Answer options will be dynamically inserted here -->
+                </div>
+
+                <div class="progress-container">
+                    <div id="progress-bar" class="progress-bar"></div>
+                </div>
+
+                <button id="validate-btn" class="btn validate-btn hidden">Validate Answer</button>
+                <button id="next-btn" class="btn next-btn hidden">Next Question</button>
+            </div>
+
+            <!-- Results Screen -->
+            <div id="results-screen" class="card hidden">
+                <h1 class="title">Quiz Complete!</h1>
+                <p class="result-text">Your final score:</p>
+                <p id="final-score" class="final-score">0 / 5</p>
+                <button id="restart-btn" class="btn">Restart Quiz</button>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
